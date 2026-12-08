@@ -1,0 +1,27 @@
+{
+  "unit": "KRW 100 million, shares in shares, prices in KRW",
+  "status": "illustrative_scenarios_not_price_target",
+  "as_of": "2026-12-08",
+  "financial_actual_date": "2026-09-30",
+  "financial_report": "https://kind.krx.co.kr/external/2026/11/12/001006/20261112001934/11013.htm",
+  "ir": "https://www.hanwhaaerospace.com/files/down.do?id=e969ea1a-efe8-4cdf-a480-709b8c409843",
+  "shares_issued": 51563401,
+  "treasury_shares_nov20": 344001,
+  "treasury_cost_q4": 1496,
+  "q3_parent_equity": 111371.78,
+  "q3_noncontrolling_equity": 80708.01,
+  "q3_net_debt_company_definition": 98527,
+  "q4_parent_earnings_assumed": 3000,
+  "q4_dividends_assumed": 0,
+  "q4_fcff_assumed": 3000,
+  "warning": "Q4 cash bridge omits financing, taxes, NCI and FX cash movements; no independently defensible value target. All years and margins are analyst illustrations, not company guidance.",
+  "scenarios": {
+    "bear": {"revenue": [280000,295000,310000,320000,328000], "margin": [0.105,0.11,0.11,0.105,0.10], "da": [7500,8000,8500,9000,9500], "capex": [12000,12000,11500,11000,10500], "dnwc": [5000,4500,4000,3500,3000], "net_income_parent": [10000,11000,12000,12500,13000], "wacc": 0.11, "ke": 0.12, "g": 0.015, "roic": 0.09, "terminal_roe": 0.08},
+    "base": {"revenue": [300000,320000,340000,355000,368000], "margin": [0.13,0.13,0.125,0.12,0.115], "da": [7500,8000,8500,9000,9500], "capex": [11000,11000,10500,10000,9500], "dnwc": [4000,3500,3000,2500,2000], "net_income_parent": [16000,17500,18500,19000,19500], "wacc": 0.10, "ke": 0.11, "g": 0.02, "roic": 0.11, "terminal_roe": 0.10},
+    "bull": {"revenue": [320000,350000,375000,395000,410000], "margin": [0.15,0.15,0.145,0.14,0.135], "da": [7500,8000,8500,9000,9500], "capex": [11000,11000,10500,10000,9500], "dnwc": [4000,3500,3000,2500,2000], "net_income_parent": [21000,23000,24500,25500,26000], "wacc": 0.09, "ke": 0.10, "g": 0.025, "roic": 0.13, "terminal_roe": 0.12}
+  },
+  "tax": 0.26,
+  "payout": 0.30,
+  "per_normalized_eps_assumption": 35000,
+  "per_multiples_illustrative": [10,15,20]
+}
